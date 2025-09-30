@@ -2,21 +2,24 @@ boto3==1.24.84
 botocore-stubs==1.27.86
 dill==0.3.5.1
 dnspython==2.2.1
-evidently==0.1.58.dev0
-fastapi==0.78.0
-from-root==1.0.2
-httptools==0.5.0
-imblearn==0.0
-mypy-boto3-s3==1.24.76
-pip-chill==1.0.1
-pymongo==4.2.0
-jinja2
-python-dotenv==0.21.0
-types-s3transfer==0.6.0.post4
-uvicorn==0.18.3
-watchfiles==0.17.0
-websockets==10.3
-wincertstore==0.2
-xgboost==1.6.2
-python-multipart
-neuro_mf
+matplotlib
+seaborn
+evidently==0.1.59.dev0      #used for monitering the drift in the data
+fastapi==0.78.0         #for the backend of the project
+from-root==1.0.2        # root of the application
+httptools==0.5.0        # connecting with the front end
+imblearn==0.0        # to deal with the unbalanced data
+mypy-boto3-s3==1.24.76        # simple storage service
+pip-chill==1.0.1        # package dependency management
+pymongo==4.2.0        # used for establishing the connection between the mongodb data base and the python
+jinja2        # flask rendering (template)
+python-dotenv==0.21.0        # to load all the environment variables and call them in the code files
+types-s3transfer==0.6.0.post4        # transfer the files into the amazon s3
+uvicorn==0.18.3        # backend server on which the fast api is running
+watchfiles==0.17.0        # used to moniter the files
+websockets==10.3        # library used to connect with the web services
+wincertstore==0.2        # to authenticate 
+xgboost==1.6.2        # it is a library which is a boosting technique used for classification
+catboost        # boosting algorithm
+python-multipart        # to send files or multi media via fast api
+neuro_mf        # neural network based library
